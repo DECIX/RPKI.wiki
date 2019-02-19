@@ -26,7 +26,7 @@ RPKI origin validation will take place in between the two stages of our already 
 First, the membership of the origin ASN in the customer cone is checked. Second, RPKI origin validation is performed only for routes that pass step 1. Third, the IRRDB prefix check will serve as a fallback if a route is validated as RPKI NotFound.
 
 The filtering flow looks like this:<br><br>
-<img src="https://github.com/DECIX/RPKI/blob/master/images/RS_IRRDB_RPKI_Filter_v1.png" width="50%">
+<img src="https://github.com/DECIX/RPKI/blob/master/images/RS_IRRDB_RPKI_Filter_v1.png" width="75%">
 
 # Option 2 - No RPKI Origin Validation Filtering for Blackholes
 Perform strict RPKI origin validation filtering only for non-blackholes. This will require no additional customer interaction if a customer wants to use blackholing, regardless of if the customer issues a ROA or not.
@@ -44,7 +44,7 @@ Filtering at the route server is executed like this:
 * For blackholes: Fall back to IRRDB validation
 
 The filtering flow looks like this:<br><br>
-<img src="https://github.com/DECIX/RPKI/blob/master/images/RS_IRRDB_RPKI_Filter_v2.png" width="50%">
+<img src="https://github.com/DECIX/RPKI/blob/master/images/RS_IRRDB_RPKI_Filter_v2.png" width="75%">
 
 # Option 3 - Strict RPKI Origin Validation Filtering for Non-Blackholes and Loose RPKI Origin Validation Filtering on Blackholes
 Perform strict RPKI origin validation filtering on non-blackholes and loose RPKI origin validation filtering on blackhole. Loose RPKI validation filtering means the origin attribute of the ROA is honored while the maxLength attribute is ignored. This will require no additional customer interaction if a customer wants to use blackholing, regardless of if the customer issues a ROA or not.
@@ -66,7 +66,7 @@ Filtering at the route server is executed like this:
     * if the result is RPKI NotFound, the route is checked against IRRDB filter 2/2 and might get accepted or rejected depending on the result
 
 The filtering flow looks like this:<br><br>
-<img src="https://github.com/DECIX/RPKI/blob/master/images/RS_IRRDB_RPKI_Filter_v3.png" width="65%">
+<img src="https://github.com/DECIX/RPKI/blob/master/images/RS_IRRDB_RPKI_Filter_v3.png" width="75%">
 
 # Related Documentation
 * RPKI, The Resource Public Key Infrastructure (RPKI) to Router Protocol, [RFC8210](https://tools.ietf.org/html/rfc8210)
