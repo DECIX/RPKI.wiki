@@ -66,7 +66,7 @@ Filtering at the route server is executed like this:
     * if the result is RPKI NotFound, the route is checked against IRRDB filter 2/2 and might get accepted or rejected depending on the result
 
 The filtering flow looks like this:<br><br>
-<img src="https://github.com/DECIX/RPKI/blob/master/images/RS_IRRDB_RPKI_Filter_v3.png" width="75%">
+<img src="https://github.com/DECIX/RPKI/blob/master/images/RS_IRRDB_RPKI_Filter_v3.png" width="85%">
 
 # Related Documentation
 * RPKI, The Resource Public Key Infrastructure (RPKI) to Router Protocol, [RFC8210](https://tools.ietf.org/html/rfc8210)
